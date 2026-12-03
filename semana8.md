@@ -14,7 +14,7 @@ Creo que ese negocio tendra sus frutos, ya que la gente actualmente y ni se diag
 
 porque tecnicamente basan sus relaciones con respecto a tendencias de redes sociales.
 
-![alt text](image.png)
+![alt text](IMG/dinero.png)
 
 **Si quieres descubrir si eres cachudo/cachuda contactate al:**
 [https://wa.me/593939770192?text=Quiero%20consultar%20si%20soy%20migagero%2Fmigagera](https://wa.me/593939770192?text=Quiero%20consultar%20si%20soy%20migagero%2Fmigagera)
