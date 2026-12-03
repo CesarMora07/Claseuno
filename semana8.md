@@ -1,4 +1,4 @@
-![alt text](IMG/image.PNG)
+![alt text](IMG/suda.png)
 # MI YO EN 10 AÑOS
 ### Nombre: Cesar Mora  -  Fecha: 03/12/206
 
